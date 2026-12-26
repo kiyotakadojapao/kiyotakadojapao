@@ -4,7 +4,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas na Faculdade Eniac**, 
 
 Meu interesse principal é desenvolvimento de software, especialmente back-end, mas também busco oportunidades em **análise e desenvolvimento de sistemas, desenvolvimento de aplicações e banco de dados**. Quero começar a atuar na área, aprender com profissionais mais experientes e evoluir na prática, participando de projetos reais.
 
-Nos projetos acadêmicos em grupo, trabalhei principalmente com interfaces web e Android: montei as páginas de um site de doceria, criei os layouts de um aplicativo de agendamento e participei do desenvolvimento de um jogo educativo sobre reciclagem. Essa experiência me mostrou o lado visível dos sistemas — agora estou me aprofundando no que acontece por trás dele: regras de negócio, dados e organização do código.
+Nos projetos acadêmicos em grupo, trabalhei principalmente com interfaces web e Android: montei as páginas de um site de doceria, criei os layouts de um aplicativo de agendamento e participei do desenvolvimento de um jogo educativo sobre reciclagem. Essa experiência me mostrou o lado visível dos sistemas, agora estou me aprofundando no que acontece por trás dele: regras de negócio, dados e organização do código.
 
 ## Atualmente
 
