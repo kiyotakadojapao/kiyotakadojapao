@@ -1,8 +1,8 @@
 # Oi, eu sou o Gusthavo Breno! 👋
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas na Faculdade Eniac**, no 3º período, e busco minha primeira oportunidade de estágio em desenvolvimento de software.
+Sou estudante de **Análise e Desenvolvimento de Sistemas na Faculdade Eniac**, no 5º período, e busco minha primeira oportunidade de estágio em desenvolvimento de software.
 
-Nos projetos acadêmicos em grupo, trabalhei principalmente com interfaces web e Android: montei as páginas de um site de doceria, criei os layouts de um aplicativo de agendamento e participei do desenvolvimento de um jogo educativo sobre reciclagem. Essa experiência me mostrou o lado visível dos sistemas — agora quero entender e construir o que acontece por trás dele.
+Nos projetos acadêmicos em grupo, trabalhei principalmente com interfaces web e Android: montei as páginas de um site de doceria, criei os layouts de um aplicativo de agendamento e participei do desenvolvimento de um jogo educativo sobre reciclagem. Essa experiência me mostrou o lado visível dos sistemas, agora quero entender e construir o que acontece por trás dele.
 
 ## Atualmente
 
