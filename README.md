@@ -12,19 +12,19 @@ Estou em busca da minha primeira oportunidade de estágio em TI. Tenho maior int
 
 ## Projetos em destaque
 
-### [Operação Cidade Limpa](https://www.construct.net/en/free-online-games/operacao-cidade-limpa-90089/play)
+### [Operação Cidade Limpa](https://github.com/kiyotakadojapao/operacao-cidade-limpa)
 
 Desenvolvi este jogo com [Daniel Melo](https://github.com/dannielms26) e [Dilmer Ronald](https://github.com/dilmerprog) em um projeto da Eniac. Você controla um reciclador que precisa recolher os resíduos da cidade enquanto desvia dos obstáculos e dos ataques do Poluidor.
 
 **Construct · Jogo educativo** &nbsp; · &nbsp; [Jogar no navegador](https://www.construct.net/en/free-online-games/operacao-cidade-limpa-90089/play)
 
-### [Delicias da Casa](https://github.com/dannielms26/projeto-site-doceria)
+### [Delicias da Casa](https://github.com/kiyotakadojapao/projeto-site-doceria)
 
 Site de uma doceria com catálogo de 12 produtos. Montei as páginas da loja, do catálogo e de contato. O visitante pode filtrar os produtos por categoria e consultar fotos, descrições e preços.
 
 **HTML · CSS · JavaScript** &nbsp; · &nbsp; [Ver o catálogo no código](https://github.com/dannielms26/projeto-site-doceria/blob/main/js/script.js)
 
-### [Aplicativo de agendamento](https://github.com/dilmerprog/service-booking-app)
+### [Aplicativo de agendamento](https://github.com/kiyotakadojapao/agenda-facil-android)
 
 Aplicativo acadêmico para consultar horários, marcar um serviço e alterar ou cancelar uma reserva. Os dados da agenda ficam no próprio dispositivo.
 
