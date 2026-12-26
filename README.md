@@ -32,7 +32,7 @@ Aplicativo acadêmico para consultar horários, marcar um serviço e alterar ou 
 
 [Ver os cinco projetos](./PROJETOS.md)
 
-## Tecnologias dos projetos
+## Tecnologias
 
 <img src="./icones/HTML.svg" width="44" alt="HTML"> <img src="./icones/CSS.svg" width="44" alt="CSS"> <img src="./icones/JavaScript.svg" width="44" alt="JavaScript"> <img src="./icones/Java-Dark.svg" width="44" alt="Java"> <img src="./icones/Git.svg" width="44" alt="Git"> <img src="./icones/Github-Dark.svg" width="44" alt="GitHub">
 
