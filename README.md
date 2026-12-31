@@ -12,11 +12,12 @@ Estou aprofundando meus conhecimentos em desenvolvimento de sistemas e construin
 
 Meus principais interesses são:
 
-- Desenvolvimento de software e aplicações
-- Programação orientada a objetos
-- Banco de dados e SQL
+- Desenvolvimento de software e aplicações webs
+- Programação Orientada a Objetos
+- Estruturação e gerenciamento de bancos de dados
 - Desenvolvimento back-end
-- APIs REST e testes automatizados
+- Automação de processos
+- Análise de dados.
 
 ## Projetos em destaque
 
