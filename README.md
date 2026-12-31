@@ -1,22 +1,22 @@
 # Oi, eu sou o Gusthavo Breno! 👋
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas na Faculdade Eniac**, no 5º período, e busco minha primeira oportunidade de estágio na área de **Tecnologia**.
+Sou estudante de **Análise e Desenvolvimento de Sistemas na Faculdade Eniac**, no 5º período, e busco minha primeira oportunidade de **estágio em Tecnologia da Informação**.
 
-Meu interesse principal é desenvolvimento de software, especialmente back-end, mas também busco oportunidades em **análise e desenvolvimento de sistemas, desenvolvimento de aplicações e banco de dados**. Quero começar a atuar na área, aprender com profissionais mais experientes e evoluir na prática, participando de projetos reais.
+Meu interesse principal é **desenvolvimento de software, especialmente back-end**, mas também busco oportunidades em análise e desenvolvimento de sistemas, aplicações e banco de dados.
 
-Nos projetos acadêmicos em grupo, trabalhei principalmente com interfaces web e Android: montei as páginas de um site de doceria, criei os layouts de um aplicativo de agendamento e participei do desenvolvimento de um jogo educativo sobre reciclagem. Essa experiência me mostrou o lado visível dos sistemas, agora estou me aprofundando no que acontece por trás dele: regras de negócio, dados e organização do código.
+Nos projetos acadêmicos em grupo, trabalhei principalmente com interfaces web e Android. Agora estou me aprofundando no que acontece por trás da tela: regras de negócio, dados e organização do código.
 
 ## Atualmente
 
-Estou no 5º período de ADS na Eniac e estudo programação dentro e fora da faculdade. No momento, meu foco está em transformar a base que construí com interfaces em uma base mais completa de desenvolvimento de sistemas:
+Estou aprofundando meus conhecimentos em desenvolvimento de sistemas e construindo projetos para colocar os conceitos em prática.
 
-- **Programação:** aprofundando lógica de programação e programação orientada a objetos, com Java e JavaScript como linguagens principais dos projetos até aqui.
-- **Back-end:** Estudando como um sistema guarda informações, aplica regras e evita problemas como duas reservas para o mesmo horário, uma dúvida que surgiu no aplicativo de agendamento e que quero saber resolver no servidor, não só na tela.
-- **Banco de dados:** Estudando modelagem e SQL, a partir da experiência com SQLite no aplicativo Android.
-- **Organização de projetos:** Aprendendo a documentar melhor o que construo, usar Git e GitHub com commits frequentes e apresentar cada projeto de forma que outra pessoa consiga entender, executar e avaliar.
-- **Próximos passos:** evoluir em TypeScript, APIs REST e testes automatizados, construindo um projeto pessoal completo, do banco de dados à interface.
+Meus principais interesses são:
 
-Também desenvolvo projetos acadêmicos em grupo, o que tem me ensinado a dividir tarefas, revisar o trabalho dos colegas e entregar dentro do prazo, habilidades que quero levar para o ambiente profissional.
+- Desenvolvimento de software e aplicações
+- Programação orientada a objetos
+- Banco de dados e SQL
+- Desenvolvimento back-end
+- APIs REST e testes automatizados
 
 ## Projetos em destaque
 
